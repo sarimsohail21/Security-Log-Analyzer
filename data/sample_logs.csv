@@ -1,0 +1,14 @@
+
+timestamp,source,event_type,username,source_ip,message
+2026-11-01 09:00:00,Windows,login_success,ali,192.168.1.10,User logged in successfully
+2026-11-01 09:02:00,Windows,login_failed,ahmed,192.168.1.20,Invalid password
+2026-11-01 09:02:10,Windows,login_failed,ahmed,192.168.1.20,Invalid password
+2026-11-01 09:02:20,Windows,login_failed,ahmed,192.168.1.20,Invalid password
+2026-11-01 09:02:30,Windows,login_failed,ahmed,192.168.1.20,Invalid password
+2026-11-01 09:02:40,Windows,login_failed,ahmed,192.168.1.20,Invalid password
+2026-11-01 09:03:00,Windows,login_success,ahmed,192.168.1.20,User logged in successfully
+2026-11-01 09:10:00,Windows,access_denied,ali,192.168.1.30,Access denied to protected resource
+2026-11-01 09:10:10,Windows,access_denied,ali,192.168.1.30,Access denied to protected resource
+2026-11-01 09:10:20,Windows,access_denied,ali,192.168.1.30,Access denied to protected resource
+2026-11-01 09:15:00,Windows,privilege_change,admin,192.168.1.5,User privilege level changed
+2026-11-01 09:20:00,Windows,login_success,usman,192.168.1.40,User logged in successfully
